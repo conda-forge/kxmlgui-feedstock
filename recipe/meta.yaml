@@ -1,5 +1,5 @@
 {% set name = "kxmlgui" %}
-{% set version = "5.76.0" %}
+{% set version = "6.10.0" %}
 {% set major_minor = ".".join(version.split(".")[:2]) %}
 
 package:
@@ -8,7 +8,7 @@ package:
 
 source:
   url: https://download.kde.org/stable/frameworks/{{ major_minor }}/kxmlgui-{{ version }}.tar.xz
-  sha256: 73ae838fb79f97243bea36d438e9bc45315183bbb6b08ab5173c822cfcb4dd82
+  sha256: 561fa755638da16cae204b670f62fab70156b9121b9313612238ca9c9e8e1292
 
 build:
   number: 0
@@ -19,6 +19,7 @@ build:
 requirements:
   build:
     - {{ compiler('c') }}
+    - {{ stdlib("c") }}
     - {{ compiler('cxx') }}
     - cmake
     - make
